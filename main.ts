@@ -36,3 +36,4 @@ for (const item of posts) {
 
 mkdirSync(outDir, { recursive: true });
 copyFileSync(listPath, join(outDir, 'POSTS.json'));
+console.log(`handed in ${posts.length} post(s)`);
